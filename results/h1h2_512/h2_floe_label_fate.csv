@@ -1,0 +1,13 @@
+service,floe,components,% of floe ice (egg code),% of FLOE-label area (standard),% in B/C components,% labelled as itself,% labelled as another class,% masked (no class >=65%),% never seen as its own label
+CIS,cake,1,0.0,0.0,100.0,0.0,100.0,0.0,100.0
+CIS,small,485,6.7,4.9,62.3,55.3,10.3,34.4,44.7
+CIS,medium,1052,21.5,20.0,60.1,67.6,7.3,25.0,32.4
+CIS,big,1354,31.3,29.9,38.2,74.9,7.7,17.5,25.1
+CIS,vast,798,32.8,36.1,17.5,87.0,2.2,10.8,13.0
+CIS,bergs,284,7.7,9.0,0.0,100.0,0.0,0.0,0.0
+DMI,cake,738,1.6,0.8,91.7,28.4,18.9,52.8,71.6
+DMI,small,1799,7.5,4.2,79.2,32.5,12.7,54.9,67.5
+DMI,medium,1754,11.3,4.9,65.0,24.6,15.9,59.5,75.4
+DMI,big,1399,17.2,8.9,62.4,29.5,23.6,46.9,70.5
+DMI,vast,1227,61.9,80.8,25.3,89.4,0.4,10.1,10.6
+DMI,bergs,873,0.5,0.4,0.0,57.2,6.7,36.0,42.8

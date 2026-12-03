@@ -1,0 +1,79 @@
+cache: 512 scenes loaded in 3 s
+  SOD: 9114/9648 polygons usable
+  FLOE: 6588/9648 polygons usable
+  JOINT: 6108/9648 polygons usable
+486 training scenes, 26 validation scenes
+iter 0  val loss 10.6756 {'SIC': 0.88, 'SOD': 0.4855, 'FLOE': 0.6326, 'JOINT': 0.8732, 'EMD': 0.3016}
+iter 50/3000  0.161 s/iter  eta 7.9 min  train {SIC: 0.7401, SOD: 0.4581, FLOE: 0.5136, JOINT: 0.7105, EMD: 0.2781}
+iter 100/3000  0.145 s/iter  eta 7.0 min  train {SIC: 0.7976, SOD: 0.2934, FLOE: 0.3559, JOINT: 0.5298, EMD: 0.2869}
+iter 150/3000  0.140 s/iter  eta 6.6 min  train {SIC: 0.7453, SOD: 0.1750, FLOE: 0.2561, JOINT: 0.4021, EMD: 0.2811}
+iter 200/3000  0.137 s/iter  eta 6.4 min  train {SIC: 0.7107, SOD: 0.1319, FLOE: 0.2091, JOINT: 0.3294, EMD: 0.2474}
+iter 250/3000  0.136 s/iter  eta 6.2 min  train {SIC: 0.6827, SOD: 0.1279, FLOE: 0.1991, JOINT: 0.3307, EMD: 0.2726}
+iter 250  val loss 8.0359 {'SIC': 0.9316, 'SOD': 0.1541, 'FLOE': 0.3409, 'JOINT': 0.5297, 'EMD': 0.3036}  (best, saved)
+iter 300/3000  0.137 s/iter  eta 6.2 min  train {SIC: 0.6631, SOD: 0.1330, FLOE: 0.1979, JOINT: 0.3320, EMD: 0.2357}
+iter 350/3000  0.136 s/iter  eta 6.0 min  train {SIC: 0.7166, SOD: 0.1322, FLOE: 0.2034, JOINT: 0.3379, EMD: 0.2476}
+iter 400/3000  0.135 s/iter  eta 5.9 min  train {SIC: 0.7060, SOD: 0.1247, FLOE: 0.1944, JOINT: 0.3221, EMD: 0.2598}
+iter 450/3000  0.134 s/iter  eta 5.7 min  train {SIC: 0.7251, SOD: 0.1265, FLOE: 0.1961, JOINT: 0.3277, EMD: 0.2447}
+iter 500/3000  0.134 s/iter  eta 5.6 min  train {SIC: 0.7175, SOD: 0.1157, FLOE: 0.1834, JOINT: 0.3138, EMD: 0.2498}
+iter 500  val loss 8.5361 {'SIC': 1.0572, 'SOD': 0.1485, 'FLOE': 0.3195, 'JOINT': 0.5175, 'EMD': 0.2938}
+iter 550/3000  0.135 s/iter  eta 5.5 min  train {SIC: 0.6912, SOD: 0.1107, FLOE: 0.1771, JOINT: 0.2947, EMD: 0.2381}
+iter 600/3000  0.134 s/iter  eta 5.4 min  train {SIC: 0.6867, SOD: 0.1154, FLOE: 0.1824, JOINT: 0.3136, EMD: 0.2425}
+iter 650/3000  0.134 s/iter  eta 5.2 min  train {SIC: 0.6790, SOD: 0.1241, FLOE: 0.1768, JOINT: 0.3076, EMD: 0.2274}
+iter 700/3000  0.134 s/iter  eta 5.1 min  train {SIC: 0.6418, SOD: 0.1231, FLOE: 0.1803, JOINT: 0.3182, EMD: 0.2299}
+iter 750/3000  0.133 s/iter  eta 5.0 min  train {SIC: 0.7070, SOD: 0.1207, FLOE: 0.1849, JOINT: 0.3226, EMD: 0.2458}
+iter 750  val loss 8.5300 {'SIC': 1.0978, 'SOD': 0.1416, 'FLOE': 0.2906, 'JOINT': 0.4867, 'EMD': 0.2845}
+iter 800/3000  0.134 s/iter  eta 4.9 min  train {SIC: 0.6377, SOD: 0.1216, FLOE: 0.1642, JOINT: 0.3087, EMD: 0.2223}
+iter 850/3000  0.134 s/iter  eta 4.8 min  train {SIC: 0.6554, SOD: 0.1185, FLOE: 0.1798, JOINT: 0.3084, EMD: 0.2484}
+iter 900/3000  0.133 s/iter  eta 4.7 min  train {SIC: 0.6197, SOD: 0.1058, FLOE: 0.1654, JOINT: 0.2883, EMD: 0.2220}
+iter 950/3000  0.133 s/iter  eta 4.6 min  train {SIC: 0.6868, SOD: 0.1053, FLOE: 0.1568, JOINT: 0.2776, EMD: 0.2314}
+iter 1000/3000  0.133 s/iter  eta 4.4 min  train {SIC: 0.7043, SOD: 0.1234, FLOE: 0.1710, JOINT: 0.3100, EMD: 0.2335}
+iter 1000  val loss 8.3254 {'SIC': 1.0506, 'SOD': 0.1411, 'FLOE': 0.2943, 'JOINT': 0.4932, 'EMD': 0.2866}
+iter 1050/3000  0.133 s/iter  eta 4.3 min  train {SIC: 0.7358, SOD: 0.1240, FLOE: 0.1785, JOINT: 0.3166, EMD: 0.2469}
+iter 1100/3000  0.133 s/iter  eta 4.2 min  train {SIC: 0.6705, SOD: 0.1192, FLOE: 0.1701, JOINT: 0.3035, EMD: 0.2317}
+iter 1150/3000  0.133 s/iter  eta 4.1 min  train {SIC: 0.6397, SOD: 0.1147, FLOE: 0.1625, JOINT: 0.2862, EMD: 0.2221}
+iter 1200/3000  0.133 s/iter  eta 4.0 min  train {SIC: 0.6934, SOD: 0.1094, FLOE: 0.1694, JOINT: 0.2947, EMD: 0.2281}
+iter 1250/3000  0.133 s/iter  eta 3.9 min  train {SIC: 0.6959, SOD: 0.1119, FLOE: 0.1713, JOINT: 0.3073, EMD: 0.2297}
+iter 1250  val loss 8.5206 {'SIC': 1.0993, 'SOD': 0.1407, 'FLOE': 0.2876, 'JOINT': 0.4857, 'EMD': 0.2819}
+iter 1300/3000  0.133 s/iter  eta 3.8 min  train {SIC: 0.6709, SOD: 0.1061, FLOE: 0.1590, JOINT: 0.2831, EMD: 0.2138}
+iter 1350/3000  0.133 s/iter  eta 3.7 min  train {SIC: 0.6991, SOD: 0.1264, FLOE: 0.1770, JOINT: 0.3185, EMD: 0.2138}
+iter 1400/3000  0.133 s/iter  eta 3.5 min  train {SIC: 0.6949, SOD: 0.1157, FLOE: 0.1705, JOINT: 0.3053, EMD: 0.2253}
+iter 1450/3000  0.133 s/iter  eta 3.4 min  train {SIC: 0.6500, SOD: 0.1087, FLOE: 0.1647, JOINT: 0.2899, EMD: 0.2203}
+iter 1500/3000  0.133 s/iter  eta 3.3 min  train {SIC: 0.5947, SOD: 0.1137, FLOE: 0.1598, JOINT: 0.2841, EMD: 0.2279}
+iter 1500  val loss 8.4211 {'SIC': 1.0595, 'SOD': 0.1451, 'FLOE': 0.3025, 'JOINT': 0.4967, 'EMD': 0.2905}
+iter 1550/3000  0.133 s/iter  eta 3.2 min  train {SIC: 0.5958, SOD: 0.1218, FLOE: 0.1573, JOINT: 0.2929, EMD: 0.2065}
+iter 1600/3000  0.133 s/iter  eta 3.1 min  train {SIC: 0.6001, SOD: 0.1055, FLOE: 0.1546, JOINT: 0.2832, EMD: 0.2238}
+iter 1650/3000  0.133 s/iter  eta 3.0 min  train {SIC: 0.6165, SOD: 0.0997, FLOE: 0.1528, JOINT: 0.2568, EMD: 0.2216}
+iter 1700/3000  0.133 s/iter  eta 2.9 min  train {SIC: 0.6421, SOD: 0.1090, FLOE: 0.1603, JOINT: 0.2883, EMD: 0.2361}
+iter 1750/3000  0.133 s/iter  eta 2.8 min  train {SIC: 0.5945, SOD: 0.1023, FLOE: 0.1482, JOINT: 0.2693, EMD: 0.2076}
+iter 1750  val loss 8.6639 {'SIC': 1.1029, 'SOD': 0.1455, 'FLOE': 0.3052, 'JOINT': 0.5003, 'EMD': 0.2962}
+iter 1800/3000  0.133 s/iter  eta 2.7 min  train {SIC: 0.6122, SOD: 0.1072, FLOE: 0.1520, JOINT: 0.2793, EMD: 0.2059}
+iter 1850/3000  0.133 s/iter  eta 2.5 min  train {SIC: 0.6612, SOD: 0.1157, FLOE: 0.1742, JOINT: 0.3080, EMD: 0.2040}
+iter 1900/3000  0.133 s/iter  eta 2.4 min  train {SIC: 0.6338, SOD: 0.1182, FLOE: 0.1620, JOINT: 0.3026, EMD: 0.2145}
+iter 1950/3000  0.133 s/iter  eta 2.3 min  train {SIC: 0.6230, SOD: 0.1066, FLOE: 0.1549, JOINT: 0.2888, EMD: 0.2300}
+iter 2000/3000  0.132 s/iter  eta 2.2 min  train {SIC: 0.5574, SOD: 0.1104, FLOE: 0.1562, JOINT: 0.2833, EMD: 0.2129}
+iter 2000  val loss 8.3873 {'SIC': 1.0689, 'SOD': 0.1399, 'FLOE': 0.2935, 'JOINT': 0.4861, 'EMD': 0.2842}
+iter 2050/3000  0.133 s/iter  eta 2.1 min  train {SIC: 0.6072, SOD: 0.1058, FLOE: 0.1537, JOINT: 0.2769, EMD: 0.2194}
+iter 2100/3000  0.133 s/iter  eta 2.0 min  train {SIC: 0.6046, SOD: 0.0987, FLOE: 0.1473, JOINT: 0.2634, EMD: 0.2155}
+iter 2150/3000  0.133 s/iter  eta 1.9 min  train {SIC: 0.6328, SOD: 0.1077, FLOE: 0.1611, JOINT: 0.2832, EMD: 0.2133}
+iter 2200/3000  0.132 s/iter  eta 1.8 min  train {SIC: 0.6553, SOD: 0.1137, FLOE: 0.1700, JOINT: 0.3048, EMD: 0.2191}
+iter 2250/3000  0.132 s/iter  eta 1.7 min  train {SIC: 0.6576, SOD: 0.1179, FLOE: 0.1682, JOINT: 0.3143, EMD: 0.2320}
+iter 2250  val loss 8.8205 {'SIC': 1.1526, 'SOD': 0.1423, 'FLOE': 0.293, 'JOINT': 0.4865, 'EMD': 0.2923}
+iter 2300/3000  0.133 s/iter  eta 1.5 min  train {SIC: 0.5811, SOD: 0.1106, FLOE: 0.1481, JOINT: 0.2831, EMD: 0.2079}
+iter 2350/3000  0.133 s/iter  eta 1.4 min  train {SIC: 0.5954, SOD: 0.1036, FLOE: 0.1487, JOINT: 0.2752, EMD: 0.2203}
+iter 2400/3000  0.133 s/iter  eta 1.3 min  train {SIC: 0.6011, SOD: 0.1059, FLOE: 0.1480, JOINT: 0.2704, EMD: 0.2154}
+iter 2450/3000  0.132 s/iter  eta 1.2 min  train {SIC: 0.6284, SOD: 0.1083, FLOE: 0.1522, JOINT: 0.2892, EMD: 0.2091}
+iter 2500/3000  0.132 s/iter  eta 1.1 min  train {SIC: 0.6264, SOD: 0.1113, FLOE: 0.1597, JOINT: 0.2869, EMD: 0.2106}
+iter 2500  val loss 8.6751 {'SIC': 1.1203, 'SOD': 0.1433, 'FLOE': 0.2963, 'JOINT': 0.4902, 'EMD': 0.2842}
+iter 2550/3000  0.133 s/iter  eta 1.0 min  train {SIC: 0.6045, SOD: 0.1001, FLOE: 0.1449, JOINT: 0.2596, EMD: 0.2241}
+iter 2600/3000  0.133 s/iter  eta 0.9 min  train {SIC: 0.6733, SOD: 0.1112, FLOE: 0.1608, JOINT: 0.3021, EMD: 0.2308}
+iter 2650/3000  0.132 s/iter  eta 0.8 min  train {SIC: 0.5978, SOD: 0.1011, FLOE: 0.1494, JOINT: 0.2647, EMD: 0.2096}
+iter 2700/3000  0.132 s/iter  eta 0.7 min  train {SIC: 0.5938, SOD: 0.1067, FLOE: 0.1501, JOINT: 0.2755, EMD: 0.2123}
+iter 2750/3000  0.132 s/iter  eta 0.6 min  train {SIC: 0.6081, SOD: 0.1052, FLOE: 0.1542, JOINT: 0.2704, EMD: 0.2111}
+iter 2750  val loss 8.5525 {'SIC': 1.0957, 'SOD': 0.145, 'FLOE': 0.2931, 'JOINT': 0.4915, 'EMD': 0.2849}
+iter 2800/3000  0.133 s/iter  eta 0.4 min  train {SIC: 0.6136, SOD: 0.0998, FLOE: 0.1498, JOINT: 0.2602, EMD: 0.2193}
+iter 2850/3000  0.133 s/iter  eta 0.3 min  train {SIC: 0.6169, SOD: 0.0991, FLOE: 0.1416, JOINT: 0.2591, EMD: 0.2016}
+iter 2900/3000  0.133 s/iter  eta 0.2 min  train {SIC: 0.6532, SOD: 0.1046, FLOE: 0.1538, JOINT: 0.2749, EMD: 0.2070}
+iter 2950/3000  0.132 s/iter  eta 0.1 min  train {SIC: 0.6023, SOD: 0.1094, FLOE: 0.1498, JOINT: 0.2778, EMD: 0.2121}
+iter 3000/3000  0.132 s/iter  eta 0.0 min  train {SIC: 0.6243, SOD: 0.1024, FLOE: 0.1522, JOINT: 0.2648, EMD: 0.2192}
+iter 3000  val loss 8.4733 {'SIC': 1.0873, 'SOD': 0.1386, 'FLOE': 0.2928, 'JOINT': 0.4841, 'EMD': 0.2904}
+done: 3000 iterations in 6.6 min (0.133 s/iter); 10k iterations would take ~22 min. best val 8.0359

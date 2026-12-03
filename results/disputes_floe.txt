@@ -1,0 +1,60 @@
+FLOE: share of ice where all of ['A', 'C2', 'D3'] agree with each other but not with the chart
+
+20190406T102029_cis  disputed  87.6% of ice   SAR 2019-04-06 10:20  chart 2019-04-06 10:19  gap +0.0 h
+20210410T201933_dmi  disputed  78.7% of ice   SAR 2021-04-10 20:19  chart 2021-04-10 20:20  gap -0.0 h
+20190810T110422_dmi  disputed  75.9% of ice   SAR 2019-08-10 11:04  chart 2019-08-10 11:05  gap -0.0 h
+20201013T080448_dmi  disputed  63.9% of ice   SAR 2020-10-13 08:04  chart 2020-10-13 08:05  gap -0.0 h
+20210328T202742_dmi  disputed  60.6% of ice   SAR 2021-03-28 20:27  chart 2021-03-28 20:25  gap +0.0 h
+20200319T101935_cis  disputed  55.1% of ice   SAR 2020-03-19 10:19  chart 2020-03-19 10:21  gap -0.0 h
+20200217T102731_cis  disputed  51.6% of ice   SAR 2020-02-17 10:27  chart 2020-02-17 10:24  gap +0.1 h
+20180124T194759_dmi  disputed  47.6% of ice   SAR 2018-01-24 19:47  chart 2018-01-24 19:50  gap -0.0 h
+20200701T114012_cis  disputed  45.3% of ice   SAR 2020-07-01 11:40  chart 2020-07-01 11:28  gap +0.2 h
+20210512T214149_cis  disputed  42.6% of ice   SAR 2021-05-12 21:41  chart 2021-05-12 21:41  gap +0.0 h
+20191011T131651_cis  disputed  39.2% of ice   SAR 2019-10-11 13:16  chart 2019-10-11 13:05  gap +0.2 h
+20210506T075557_dmi  disputed  36.1% of ice   SAR 2021-05-06 07:55  chart 2021-05-06 07:55  gap +0.0 h
+20211212T211242_dmi  disputed  30.4% of ice   SAR 2021-12-12 21:12  chart 2021-12-12 21:15  gap -0.0 h
+20180716T110418_cis  disputed  30.2% of ice   SAR 2018-07-16 11:04  chart 2018-07-16 11:08  gap -0.1 h
+20180903T123331_cis  disputed  26.2% of ice   SAR 2018-09-03 12:33  chart 2018-09-03 12:18  gap +0.3 h
+20180707T113313_cis  disputed  22.6% of ice   SAR 2018-07-07 11:33  chart 2018-07-07 11:35  gap -0.0 h
+20200719T123046_cis  disputed  20.9% of ice   SAR 2020-07-19 12:30  chart 2020-07-19 12:27  gap +0.1 h
+20210430T205436_dmi  disputed  18.9% of ice   SAR 2021-04-30 20:54  chart 2021-04-30 20:55  gap -0.0 h
+20180917T121813_cis  disputed  18.1% of ice   SAR 2018-09-17 12:18  chart 2018-09-17 12:11  gap +0.1 h
+20180623T114935_cis  disputed  16.3% of ice   SAR 2018-06-23 11:49  chart 2018-06-23 11:50  gap -0.0 h
+
+--- details for the most disputed scenes ---
+
+20190406T102029_cis  (87.6% of ice disputed)
+  scene centre lat 55.78, lon -59.89
+  disputed area: lat 55.04 to 56.58, lon -59.98 to -56.91
+  most common: models big / chart small (41%); models big / chart medium (35%)
+  Worldview (MODIS true colour, 2019-04-06): https://worldview.earthdata.nasa.gov/?p=geographic&l=MODIS_Terra_CorrectedReflectance_TrueColor,MODIS_Aqua_CorrectedReflectance_TrueColor,Coastlines_15m&t=2019-04-06&v=-60.98,54.54,-55.91,57.08
+
+20210410T201933_dmi  (78.7% of ice disputed)
+  scene centre lat 58.96, lon -40.80
+  disputed area: lat 59.59 to 60.72, lon -44.61 to -41.32
+  most common: models small / chart cake (83%); models water / chart cake (6%)
+  Worldview (MODIS true colour, 2021-04-10): https://worldview.earthdata.nasa.gov/?p=geographic&l=MODIS_Terra_CorrectedReflectance_TrueColor,MODIS_Aqua_CorrectedReflectance_TrueColor,Coastlines_15m&t=2021-04-10&v=-45.61,59.09,-40.32,61.22
+
+20190810T110422_dmi  (75.9% of ice disputed)
+  scene centre lat 74.51, lon -60.73
+  disputed area: lat 73.12 to 76.07, lon -63.85 to -56.25
+  most common: models big / chart bergs (76%); models water / chart bergs (17%)
+  Worldview (MODIS true colour, 2019-08-10): https://worldview.earthdata.nasa.gov/?p=geographic&l=MODIS_Terra_CorrectedReflectance_TrueColor,MODIS_Aqua_CorrectedReflectance_TrueColor,Coastlines_15m&t=2019-08-10&v=-64.85,72.62,-55.25,76.57
+
+20201013T080448_dmi  (63.9% of ice disputed)
+  scene centre lat 70.10, lon -19.74
+  disputed area: lat 68.78 to 71.89, lon -24.80 to -18.97
+  most common: models small / chart cake (82%); models medium / chart cake (6%)
+  Worldview (MODIS true colour, 2020-10-13): https://worldview.earthdata.nasa.gov/?p=geographic&l=MODIS_Terra_CorrectedReflectance_TrueColor,MODIS_Aqua_CorrectedReflectance_TrueColor,Coastlines_15m&t=2020-10-13&v=-25.80,68.28,-17.97,72.39
+
+20210328T202742_dmi  (60.6% of ice disputed)
+  scene centre lat 61.03, lon -43.65
+  disputed area: lat 59.38 to 62.83, lon -44.33 to -40.92
+  most common: models medium / chart small (43%); models small / chart cake (42%)
+  Worldview (MODIS true colour, 2021-03-28): https://worldview.earthdata.nasa.gov/?p=geographic&l=MODIS_Terra_CorrectedReflectance_TrueColor,MODIS_Aqua_CorrectedReflectance_TrueColor,Coastlines_15m&t=2021-03-28&v=-45.33,58.88,-39.92,63.33
+
+20200319T101935_cis  (55.1% of ice disputed)
+  scene centre lat 58.46, lon -58.88
+  disputed area: lat 56.81 to 60.27, lon -61.75 to -58.83
+  most common: models big / chart vast (54%); models vast / chart big (20%)
+  Worldview (MODIS true colour, 2020-03-19): https://worldview.earthdata.nasa.gov/?p=geographic&l=MODIS_Terra_CorrectedReflectance_TrueColor,MODIS_Aqua_CorrectedReflectance_TrueColor,Coastlines_15m&t=2020-03-19&v=-62.75,56.31,-57.83,60.77

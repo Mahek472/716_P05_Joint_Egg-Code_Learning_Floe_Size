@@ -1,0 +1,80 @@
+checkpoint epoch 192; model unet_regression, filters [32, 32, 64, 64], downsample x10, 16 input variables
+model loaded on cuda
+20 test scenes
+  20180124T194759_dmi
+  20180623T114935_cis
+  20180707T113313_cis
+  20180716T110418_cis
+  20180903T123331_cis
+  20180917T121813_cis
+  20190406T102029_cis
+  20190810T110422_dmi
+  20191011T131651_cis
+  20200217T102731_cis
+  20200319T101935_cis
+  20200701T114012_cis
+  20200719T123046_cis
+  20201013T080448_dmi
+  20210328T202742_dmi
+  20210410T201933_dmi
+  20210430T205436_dmi
+  20210506T075557_dmi
+  20210512T214149_cis
+  20211212T211242_dmi
+
+=== Official AutoICE-style scores (published MMSeaIce: SIC 91.7, SOD 87.2, FLOE 73.7) ===
+ALL   SIC R2 91.2   SOD F1 88.3   FLOE F1 73.5   combined 86.5
+      FLOE F1 per class (0=water,1=cake..6=bergs): {0: np.float64(96.98), 1: np.float64(0.0), 2: np.float64(20.96), 3: np.float64(7.51), 4: np.float64(53.42), 5: np.float64(55.69), 6: np.float64(0.0)}
+CIS   SIC R2 88.1   SOD F1 87.0   FLOE F1 72.0   combined 84.4
+      FLOE F1 per class (0=water,1=cake..6=bergs): {0: np.float64(95.9), 2: np.float64(25.43), 3: np.float64(2.25), 4: np.float64(60.4), 5: np.float64(55.07)}
+DMI   SIC R2 95.1   SOD F1 91.6   FLOE F1 75.3   combined 89.7
+      FLOE F1 per class (0=water,1=cake..6=bergs): {0: np.float64(97.87), 1: np.float64(0.0), 2: np.float64(19.15), 3: np.float64(16.28), 4: np.float64(12.58), 5: np.float64(58.2), 6: np.float64(0.0)}
+
+=== Against the egg codes: share of ice per class (egg code vs predicted) ===
+FLOE_CIS (169 polygons):
+   cake       egg   0.0%   predicted   0.0%
+   small      egg   1.5%   predicted   3.7%
+   medium     egg   5.7%   predicted   8.7%
+   big        egg  29.0%   predicted  61.8%
+   vast       egg  63.7%   predicted  25.8%
+   bergs      egg   0.0%   predicted   0.0%
+   L1 composition error: {'all': 0.874, 'pairing_unrecoverable': 0.992, 'pairing_recoverable': 0.841}
+FLOE_DMI (174 polygons):
+   cake       egg  14.8%   predicted   0.0%
+   small      egg  13.6%   predicted  22.5%
+   medium     egg  17.4%   predicted  10.2%
+   big        egg  22.3%   predicted  28.3%
+   vast       egg  29.4%   predicted  38.9%
+   bergs      egg   2.4%   predicted   0.0%
+   L1 composition error: {'all': 1.142, 'pairing_unrecoverable': 1.207, 'pairing_recoverable': 0.891}
+FLOE_ALL (343 polygons):
+   cake       egg   4.8%   predicted   0.0%
+   small      egg   5.4%   predicted   9.3%
+   medium     egg   9.5%   predicted   9.1%
+   big        egg  26.9%   predicted  51.8%
+   vast       egg  52.6%   predicted  29.7%
+   bergs      egg   0.8%   predicted   0.0%
+   L1 composition error: {'all': 0.961, 'pairing_unrecoverable': 1.127, 'pairing_recoverable': 0.846}
+SOD_CIS (278 polygons):
+   new        egg   3.0%   predicted   3.0%
+   young      egg   8.3%   predicted  12.5%
+   thin FYI   egg   9.4%   predicted   0.8%
+   thick FYI  egg  71.7%   predicted  78.6%
+   old        egg   7.6%   predicted   5.1%
+   L1 composition error: {'all': 0.43, 'pairing_unrecoverable': 1.031, 'pairing_recoverable': 0.266}
+SOD_DMI (236 polygons):
+   new        egg   9.4%   predicted   2.2%
+   young      egg  20.0%   predicted  22.7%
+   thin FYI   egg  16.5%   predicted   5.9%
+   thick FYI  egg  22.9%   predicted  32.0%
+   old        egg  31.3%   predicted  37.2%
+   L1 composition error: {'all': 0.675, 'pairing_unrecoverable': 0.664, 'pairing_recoverable': 0.708}
+SOD_ALL (514 polygons):
+   new        egg   5.0%   predicted   2.8%
+   young      egg  11.9%   predicted  15.3%
+   thin FYI   egg  11.6%   predicted   2.2%
+   thick FYI  egg  56.7%   predicted  65.6%
+   old        egg  14.9%   predicted  14.1%
+   L1 composition error: {'all': 0.505, 'pairing_unrecoverable': 0.809, 'pairing_recoverable': 0.322}
+
+saved baseline_a/baseline_a_results.json
