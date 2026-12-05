@@ -18,7 +18,7 @@ setup)
     export PATH="$PWD/bin:$PATH"
     uv venv venv --python python3
     source venv/bin/activate
-    uv pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+    uv pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
     uv pip install -r requirements.txt
     [ -d "$MMSEAICE" ] || git clone https://github.com/echonax07/MMSeaIce.git "$MMSEAICE"
     git -C "$MMSEAICE" checkout 01c7730565712f58b1ebe8049972379a9f0a0dce
@@ -65,10 +65,13 @@ eval)
     done
     ;;
 report)
-    E=""; for m in A B C B2 C2 D2 D3; do E="$E $m=eval_$m.json"; done
-    for pr in "B C" "B2 C2" "C2 D2" "C2 D3" "D2 D3" "A C2"; do
-        python $CODE/train_bc.py compare $E --pair $pr
-    done | tee results/compare_main.txt
+    # summary tables (results/report_summary.txt, results/tables/*.csv) and the result figures
+    # (results/figures: composition_error, class_shares, training_curves, systematic_shifts, maps_*)
+    E=""; Dd=""; R=""
+    for m in A B C B2 C2 D2 D3; do E="$E --eval $m=eval_$m.json"; Dd="$Dd --dir $m=evaldir_$m"; done
+    for m in B C B2 C2 D2 D3; do R="$R --run $m=results/logs/history_$m.json"; done
+    python $CODE/make_report.py $E $Dd $R --pair B:C --pair B2:C2 --pair C2:D2 --pair C2:D3 --pair D2:D3 --pair A:C2 \
+        --maps A,C2,D3 --fig-dir results/figures --table-dir results/tables | tee results/report_summary.txt
     ;;
 disputes)
     for c in SOD FLOE; do
@@ -90,10 +93,14 @@ ablations)
     done
     ;;
 ablreport)
-    E=""; for m in A C2 D3 F2 C2E C2CIS C2DMI; do E="$E $m=eval_$m.json"; done
-    for pr in "C2 F2" "C2 C2E" "C2 C2CIS" "C2 C2DMI"; do
-        python $CODE/train_bc.py compare $E --pair $pr
-    done | tee results/compare_ablations.txt
+    # the same for the ablations: results/ablations_summary.txt, results/tables/ablations_*.csv,
+    # results/figures/ablations_*.png (ablations_composition_error.png = README Fig. 7)
+    E=""; Dd=""; R=""
+    for m in A C2 D3 F2 C2E C2CIS C2DMI; do E="$E --eval $m=eval_$m.json"; Dd="$Dd --dir $m=evaldir_$m"; done
+    for m in C2 F2 C2E C2CIS C2DMI; do R="$R --run $m=results/logs/history_$m.json"; done
+    python $CODE/make_report.py $E $Dd $R --pair C2:F2 --pair C2:C2E --pair C2:C2CIS --pair C2:C2DMI \
+        --maps C2,F2,C2E --fig-dir results/figures --fig-prefix ablations_ --table-dir results/tables \
+        | tee results/ablations_summary.txt
     ;;
 evalckpt)
     for m in A B C B2 C2 D2 D3 F2 C2E C2CIS C2DMI; do

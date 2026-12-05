@@ -39,3 +39,6 @@ Thumbs.db
 *.fdb_latexmk
 *.fls
 !results/logs/*.log
+
+# optional HTML report from make_report.py --out (not part of the submission)
+*.html
